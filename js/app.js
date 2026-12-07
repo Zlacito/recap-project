@@ -30,7 +30,7 @@ console.log ("Conversion rate: " + conversionRate + "%");
 */
 
 
-const budget  = 5000;
+const budget  = 10000;
 const clicks = 2500;
 const conversion = 100;
 const revenue = 15000;
